@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amrithaudbhava Store - Kaya Kalpa Vridhi</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap');
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background: linear-gradient(135deg, #f8f5f0 0%, #f0e6d2 100%);
+        }
+        
+        header {
+            background: linear-gradient(135deg, #2e4a2f, #1e331f);
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+        
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            font-weight: 700;
+            color: #ffd700;
+        }
+        
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('https://source.unsplash.com/random/1600x900/?ayurveda,herbs') center/cover no-repeat;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-top: 70px;
+        }
+        
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: #ffd700;
+        }
+        
+        .section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h2 {
+            font-family: 'Playfair Display', serif;
+            text-align: center;
+            font-size: 2.8rem;
+            margin-bottom: 50px;
+            color: #1e331f;
+        }
+        
+        .product-highlight {
+            background: white;
+            border-radius: 20px;
+            padding: 50px 30px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 80px;
+        }
+        
+        .price {
+            font-size: 2.4rem;
+            font-weight: 700;
+            color: #d4af37;
+            margin: 15px 0;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+        }
+        
+        .benefit-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+        
+        .benefit-card:hover {
+            transform: translateY(-8px);
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: #d4af37;
+            color: #1e331f;
+            padding: 18px 40px;
+            font-size: 1.3rem;
+            font-weight: 600;
+            border-radius: 50px;
+            text-decoration: none;
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+        }
+        
+        .contact-section {
+            background: #1e331f;
+            color: white;
+            text-align: center;
+        }
+        
+        footer {
+            background: #111;
+            color: #aaa;
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">Amrithaudbhava</div>
+            <div>Ayurvedic Herb Store</div>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div style="max-width: 800px; padding: 0 20px;">
+            <h1>Kaya Kalpa Vridhi</h1>
+            <p style="font-size: 1.6rem; margin: 20px 0;">Revitalize Your Body • Boost Sexual Performance • Ayurvedic Power</p>
+            <a href="#product" class="cta-button">Shop Now - ₹1000</a>
+        </div>
+    </section>
+
+    <!-- Featured Product -->
+    <section id="product" class="section" style="background: #f8f5f0;">
+        <h2>Featured Product</h2>
+        <div class="product-highlight">
+            <div style="font-size: 5rem; margin-bottom: 20px;">🌿</div>
+            <h2 style="color: #1e331f; font-size: 2.5rem;">Kaya Kalpa Vridhi</h2>
+            <p style="font-size: 1.3rem; color: #555;">Premium Ayurvedic Formulation for Vitality & Performance</p>
+            <div class="price">₹1,000 <span style="font-size:1rem; color:#666;">/ 100 Grams</span></div>
+            <a href="#contact" class="cta-button">Order Now</a>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="section">
+        <h2>Key Benefits of Kaya Kalpa Vridhi</h2>
+        <div class="benefits-grid">
+            
+            <div class="benefit-card">
+                <h3>🌟 Anti-Aging & Longevity</h3>
+                <p>It helps slow the aging process, repairs tissues, promotes youthful skin, and may support overall vitality and lifespan extension in classical descriptions.</p>
+            </div>
+            
+            <div class="benefit-card">
+                <h3>🛡️ Boosts Immunity & Vitality</h3>
+                <p>Strengthens the body's natural defense, improves vigor, energy, and stamina.</p>
+            </div>
+            
+            <div class="benefit-card">
+                <h3>♻️ Detoxification</h3>
+                <p>Clears accumulated toxins (ama) through cleansing practices, improving metabolism and digestion.</p>
+            </div>
+            
+            <div class="benefit-card">
+                <h3>🧠 Mental Clarity & Stress Relief</h3>
+                <p>Enhances focus, memory, emotional balance, and reduces anxiety.</p>
+            </div>
+            
+            <div class="benefit-card">
+                <h3>💪 Improved Strength & Tissue Rejuvenation</h3>
+                <p>Repairs and nourishes body tissues (dhatus), supporting muscle/joint health and physical endurance.</p>
+            </div>
+            
+            <div class="benefit-card">
+                <h3>✨ Skin Health & Radiance</h3>
+                <p>Promotes glowing, healthier skin as a visible sign of internal rejuvenation.</p>
+            </div>
+        </div>
+
+        <p style="text-align: center; margin-top: 50px; font-size: 1.2rem; font-style: italic; color: #1e331f;">
+            Specially formulated to boost sexual stamina, performance, and overall vitality naturally.
+        </p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact-section">
+        <h2>Looking to Boost Your Sex Life?</h2>
+        <p style="font-size: 1.4rem; max-width: 700px; margin: 30px auto;">
+            Experience the ancient Ayurvedic power of <strong>Kaya Kalpa Vridhi</strong>
+        </p>
+        
+        <div style="margin: 40px auto; max-width: 500px; background: rgba(255,255,255,0.1); padding: 40px; border-radius: 20px;">
+            <p style="font-size: 2rem; margin-bottom: 10px;">📞 +91 98765 43210</p>
+            <p style="font-size: 1.6rem; margin-bottom: 30px;">✉️ amrithaudbhava@gmail.com</p>
+            
+            <a href="#" style="display: inline-block; background: #ffd700; color: #1e331f; padding: 16px 40px; border-radius: 50px; text-decoration: none; font-weight: 700; font-size: 1.2rem;">
+                Order Kaya Kalpa Vridhi (100g) - ₹1000
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p><strong>Amrithaudbhava Store</strong> © 2026 | Authentic Ayurvedic Herbs for Vitality</p>
+        <p style="margin-top: 10px;">Results may vary. Consult your physician before use.</p>
+    </footer>
+
+</body>
+</html>
+How to use:
+Copy all the code → Paste into a new file → Save as index.html → Open in any browser.
+The benefits are now clearly displayed in elegant cards. Would you like me to add more sections, change colors, or add any other details?
